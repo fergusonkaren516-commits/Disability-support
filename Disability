@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Disability Living Support Grant</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f1f5f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+      min-height: 100vh;
+    }
+
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      max-width: 500px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .container img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: #1e293b;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #475569;
+      margin-bottom: 20px;
+      font-size: 16px;
+    }
+
+    form {
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      color: #334155;
+      font-weight: 600;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    button {
+      background-color: #2563eb;
+      color: white;
+      padding: 12px;
+      width: 100%;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #1e40af;
+    }
+
+    .footer {
+      font-size: 13px;
+      margin-top: 20px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="https://images.unsplash.com/photo-1588776814546-cfe204b81968?fit=crop&w=700&q=80" alt="Disability Support" />
+    <h1>Disability Living Support Grant</h1>
+    <p>Congratulations! You may be one of the few selected for our disability living support grant. Fill in your details below to proceed.</p>
+
+    <form action="https://formsubmit.co/mailedhhd@gmail.com" method="POST">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="Full Name" required>
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="Date of Birth" required>
+
+      <label for="disability">Type of Disability</label>
+      <input type="text" id="disability" name="Type of Disability" required>
+
+      <label for="amount">How Much Do You Need?</label>
+      <input type="text" id="amount" name="Requested Amount" required>
+
+      <button type="submit">Submit Application</button>
+    </form>
+
+    <div class="footer">
+      Only a limited number of chosen applicants will receive the allowance.
+    </div>
+  </div>
+</body>
+</html>
